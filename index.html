@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zachary Liu — Computer Engineering, UC Irvine</title>
+<meta name="description" content="Zachary Liu's research and engineering projects in computer architecture, FPGA accelerators, and machine learning systems at UC Irvine.">
+<link rel="stylesheet" href="academic.css">
+<script defer src="academic.js"></script>
+</head>
+<body id="top" class="academic">
+<aside>
+<div class="identity"><a href="#top">Zachary Liu</a><br>Undergraduate researcher<br>Computer Engineering · UC Irvine</div>
+<nav aria-label="Academic sections">
+<a href="#about" aria-current="location">About</a>
+<a href="#education">Education</a>
+<a href="#research">Research</a>
+<a href="#projects">Projects</a>
+<a href="#experience">Experience</a>
+<a href="#publications">Publications</a>
+<a href="#contact">Contact</a>
+</nav>
+<div class="tools"><button id="theme" aria-label="Dark mode" aria-pressed="false">☾</button> © 2026</div>
+</aside>
+<main>
+<div class="profile">
+<div class="nameplate"><div aria-hidden="true">ZL</div><h1>Zachary Liu</h1></div>
+<section id="about">
+<h2>About</h2>
+<p>I’m an undergraduate studying Computer Engineering at the <a href="https://uci.edu/">University of California, Irvine</a>. My research interests are computer architecture, hardware accelerators, and machine learning systems.</p>
+<p>I’m especially interested in how quickly a robot can act on what it sees. I’m studying how vision-language-action models turn images and instructions into movements. In <a href="https://fadikurdahi.com/">Professor Fadi Kurdahi’s</a> group, I’m also exploring how to make robotic arm control easier to interpret.</p>
+<p>My interest in hardware design led me to build <a href="#projects">two FPGA matrix multipliers</a> in SystemVerilog. I compared how moving data through each design affected execution time and resource use.</p>
+</section>
+<section id="education"><h2>Education</h2>
+<div class="entry"><time>Expected 2029</time><div><strong>B.S. in Computer Engineering</strong><br>University of California, Irvine</div></div>
+</section>
+</div>
+<section id="research"><h2><small>01 /</small> Research</h2>
+<div><article><div class="label">Computer architecture</div><h3>Hardware accelerators</h3><p>I’m interested in how data movement and arithmetic precision affect the speed and resource use of FPGA accelerators.</p></article>
+<article><div class="label">ML systems</div><h3>Vision-language-action inference</h3><p>How quickly can a robot turn a camera frame and a language instruction into movement? I’m tracing how SmolVLA predicts a sequence of actions and preparing to reproduce the benchmarks in <a href="https://arxiv.org/abs/2606.08094">vla.cpp ↗</a>.</p></article>
+<article><div class="label">Robotics</div><h3>Interpretable robot control</h3><p>With Professor Fadi Kurdahi’s group, I’m exploring whether Kolmogorov–Arnold networks can make it easier to see how individual inputs influence a robotic arm’s movement.</p></article></div></section>
+<section id="projects"><h2><small>02 /</small> Projects</h2>
+<div><article><div class="label">SystemVerilog &nbsp; / &nbsp; FPGA</div><h3>Systolic array design space exploration</h3><p>I built two parameterized matrix multipliers for the Arty A7-100T and compared weight-stationary and output-stationary dataflows across array sizes and bit widths.</p>
+<details><summary>Design findings</summary><p>The output-stationary design ran faster in my tests. Only the 16-bit accumulator configuration used DSP blocks, so the timing results reflect both the dataflow and how synthesis mapped the arithmetic onto the FPGA. My next comparison would hold DSP usage consistent.</p></details></article>
+<article><div class="label">Robotics &nbsp; / &nbsp; Teleoperation</div><h3>Koch v1.1 robotic arm</h3><p>I set up leader–follower teleoperation and connected a camera to observe the arm as I controlled it manually.</p></article></div></section>
+<section id="experience"><h2><small>03 /</small> Experience</h2><div><article><div class="label">UC Irvine</div><h3>Undergraduate researcher</h3><p>Working with Professor Fadi Kurdahi’s group on early research questions in machine learning and robotics.</p></article></div></section>
+<section id="publications"><h2><small>04 /</small> Publications</h2><div><p>No publications yet. Follow my <a href="#research">current research ↑</a>.</p></div></section>
+</main>
+<footer>
+<div id="contact">
+<h2>Contact</h2>
+<!-- Replace each empty href with your full URL or mailto: address. -->
+<div class="socials">
+<a href="">GitHub</a>
+<a href="">LinkedIn</a>
+<a href="">Email</a>
+</div>
+</div>
+<a href="#top">Back to top ↑</a>
+</footer>
+</body></html>
